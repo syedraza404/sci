@@ -162,3 +162,14 @@ body.ka-world main,body.tr-world main,body.wm-world main{scroll-margin-top:104px
 .ka-tr-related .ka-links{margin-top:0}
 @media(max-width:760px){.ka-topnav,.ka-subnav{padding-left:12px;padding-right:12px}.ka-topnav button,.ka-subnav button{font-size:.72rem!important;padding:7px 8px!important}.ka-panel{padding:14px}.ka-atlas{gap:13px}.ka-bar{padding:10px;gap:8px}.ka-field{flex-basis:130px}.ka-two,.ka-figure-row,.ka-split,.ka-institution-compare{grid-template-columns:1fr}.ka-list{max-height:210px}.ka-list button{padding:9px 12px}.ka-inst-profile+.ka-inst-profile{border-left:0;border-top:2px solid #d8e3d5;padding:16px 0 0}.ka-chronrow{grid-template-columns:80px minmax(0,1fr);gap:9px}.ka-chronrow>.ka-chip{grid-column:2}.ka-authority-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.ka-sim{grid-template-columns:1fr;gap:4px;text-align:center}.ka-sim>div{min-height:0}.ka-sim>span{transform:rotate(90deg)}.ka-sim .ka-tiles{justify-content:center}.ka-position-grid{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}.ka-map-scroll{max-height:380px}.ka-source-ledger{max-height:600px}.ka-card-grid{grid-template-columns:1fr}.ka-kicker{font-size:.65rem}.ka-sectionhead{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){.ka-atlas *{scroll-behavior:auto!important}}
+.ka-overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ka-overview-grid .ka-panel{display:flex;flex-direction:column}
+.ka-overview-grid .ka-panel>p{color:#687a6e;font-size:.82rem}
+.ka-overview-links{display:grid;gap:5px;margin-top:auto}
+.ka-overview-links button{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;border:1px solid #dce7d9;border-radius:6px;background:#f4f8ef;padding:9px;color:#2c5945;cursor:pointer}
+.ka-overview-links button:hover{border-color:#6d987a;background:#e6f2e3}
+.ka-overview-links span:first-child{display:grid;gap:4px}
+.ka-overview-links strong{font-size:.82rem}
+.ka-overview-links small{color:#64806e;font-size:.72rem;font-weight:400}
+@media(max-width:920px){.ka-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ka-overview-grid{grid-template-columns:1fr}}

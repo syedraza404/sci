@@ -78,3 +78,10 @@ body.tr-world .toolbar{display:none}
 .tr-empty{padding:28px;text-align:center;color:#68776d}
 .tr-atlas button:focus-visible,.tr-atlas select:focus-visible,.tr-atlas input:focus-visible,.tr-trace-button:focus-visible{outline:2px solid #347366;outline-offset:2px}
 @media(max-width:760px){.tr-topics{grid-template-columns:1fr 1fr;gap:10px;padding:12px}.tr-topics>div:first-child{grid-column:1/-1}.tr-header{flex-direction:column;gap:7px}.tr-chart-panel,.tr-panel,.tr-lens,.tr-edge-panel{padding:13px}.tr-subhead{flex-wrap:wrap}.tr-detail-grid{grid-template-columns:1fr}.tr-time{grid-template-columns:1fr;gap:8px}.tr-time-buttons{justify-content:flex-end}.tr-scroll{max-height:65vh}.tr-legend{gap:3px}.tr-legend button,.tr-legend>span{font-size:.69rem;padding:4px 5px}.tr-header .tr-mosaic-button{white-space:normal}.tr-count{white-space:normal}}
+body.tr-world main{scroll-margin-top:112px}
+.tr-region-label{fill:#557065;font-size:9.5px;font-weight:600}
+.tr-layout-toggle{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 9px}
+.tr-layout-toggle>span{font-size:.72rem;color:#66776e;font-weight:650;margin-right:4px}
+.tr-layout-toggle button{color:#42675a;background:#fff;border:1px solid #cbd8cc;border-radius:6px;padding:6px 10px;font-size:.76rem;cursor:pointer}
+.tr-layout-toggle button.active{color:#fff;background:#347366;border-color:#347366}
+.tr-inspector,#tr-network{scroll-margin-top:115px}

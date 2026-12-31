@@ -15,7 +15,7 @@ bruno:'“Giordano Bruno,” Stanford Encyclopedia of Philosophy.|https://plato.
 cop:'Nicolaus Copernicus, De revolutionibus orbium coelestium (1543), book I.',
 hybrid:'Robert S. Westman, The Copernican Question: Prognostication, Skepticism, and Celestial Order (University of California Press, 2011).',
 newton:'Isaac Newton, Principia (1687), books I and III; NASA, What Is a Barycenter?|https://spaceplace.nasa.gov/barycenter/en/',
-china:'Xu Fengxian, “Ancient Chinese Astronomy,” in The Oxford Handbook of the History of Physics; Nathan Sivin, Cosmos and Computation in Early Chinese Mathematical Astronomy (2009).',
+china:'Xu Fengxian, chapter on ancient Chinese astronomy, Oxford University Press; Nathan Sivin, Cosmos and Computation in Early Chinese Mathematical Astronomy (2009).',
 ming:'Benjamin A. Elman, On Their Own Terms: Science in China, 1550–1900 (Harvard University Press, 2005).',
 alchemy:'National Library of Medicine, Islamic Medical Manuscripts: Alchemy.|https://www.nlm.nih.gov/hmd/arabic/alchemy1.html',
 jabir:'Encyclopaedia Iranica, “Kimiā.”|https://www.iranicaonline.org/articles/kimia/',

@@ -17,7 +17,8 @@ body.ka-world main,body.tr-world main,body.wm-world main{scroll-margin-top:104px
 .ka-atlas h4{font-size:.87rem;margin:0 0 7px;color:#416651}
 .ka-atlas p{font-size:.9rem;line-height:1.62;margin:0 0 10px;color:#344a41}
 .ka-header{display:flex;justify-content:space-between;align-items:start;gap:18px;margin:8px 0 0}
-.ka-header p{max-width:850px;margin:0;color:#526a5e}
+.ka-header > div:first-child{flex:1 1 auto;min-width:0}
+.ka-header p{margin:0;color:#526a5e}
 .ka-kicker{display:block;font-size:.7rem;line-height:1.3;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#648076;margin:0 0 7px}
 .ka-meta{display:inline-flex;align-items:center;flex:0 0 auto;padding:6px 9px;border-radius:6px;font-size:.72rem;color:#46614c;background:#e9f0e5;font-weight:600}
 .ka-bar{display:flex;flex-wrap:wrap;align-items:end;gap:10px;padding:13px;background:#f8faf5;border:1px solid var(--ka-border);border-radius:9px}
@@ -180,7 +181,7 @@ body.ka-world main,body.tr-world main,body.wm-world main{scroll-margin-top:104px
 .cd-dossier h3,.cd-dossier h4,.cd-dossier p{margin:0}
 .cd-dossier .ka-sectionhead{margin:0}
 .cd-dossier .cd-question{font-size:1.04rem;color:#426257;margin-top:5px;font-weight:600}
-.cd-lead{max-width:90ch;font-size:1.02rem;color:#293f35}
+.cd-lead{width:100%;font-size:1.02rem;color:#293f35}
 .cd-stakes{border-left:4px solid #6a9982;background:#f4f8ef;border-radius:5px;padding:12px 15px}
 .cd-stakes strong,.cd-context-grid h4{color:#244c3e}
 .cd-stakes p{margin-top:3px}
@@ -202,7 +203,7 @@ body.ka-world main,body.tr-world main,body.wm-world main{scroll-margin-top:104px
 .cd-timeline button.active{border-color:#315f4c;background:#315f4c;color:white}
 .cd-timeline button:not(.active):hover,.cd-position:hover{background:#e9f1e7}
 .cd-stage-summary{padding:16px;background:#f0f5ed;border:1px solid #d4e2d3;border-radius:9px;display:grid;gap:6px}
-.cd-stage-summary p{max-width:100ch}
+.cd-stage-summary p{width:100%;max-width:none}
 .cd-dossier .cd-subhead{color:#284b3b;font-size:1.06rem;margin-top:1px}
 .cd-evidence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .cd-evidence-card{display:grid;grid-template-rows:auto auto 1fr;gap:10px;padding:15px;border:1px solid #d4e0d3;border-radius:8px;background:#fff}

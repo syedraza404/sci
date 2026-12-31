@@ -173,3 +173,82 @@ body.ka-world main,body.tr-world main,body.wm-world main{scroll-margin-top:104px
 .ka-overview-links small{color:#64806e;font-size:.72rem;font-weight:400}
 @media(max-width:920px){.ka-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.ka-overview-grid{grid-template-columns:1fr}}
+
+
+/* Controversy dossiers: compact chronology and progressive detail. */
+.cd-dossier{display:grid;gap:15px;scroll-margin-top:122px;line-height:1.59}
+.cd-dossier h3,.cd-dossier h4,.cd-dossier p{margin:0}
+.cd-dossier .ka-sectionhead{margin:0}
+.cd-dossier .cd-question{font-size:1.04rem;color:#426257;margin-top:5px;font-weight:600}
+.cd-lead{max-width:90ch;font-size:1.02rem;color:#293f35}
+.cd-stakes{border-left:4px solid #6a9982;background:#f4f8ef;border-radius:5px;padding:12px 15px}
+.cd-stakes strong,.cd-context-grid h4{color:#244c3e}
+.cd-stakes p{margin-top:3px}
+.cd-jump{display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}
+.cd-jump a{font-size:.85rem;color:#265d49;border:1px solid #b9cdbf;background:#f5f8f3;padding:8px 12px;border-radius:6px;text-decoration:none;line-height:1.3}
+.cd-jump a:hover{background:#e4efe3;text-decoration:underline}
+.cd-heading{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cd-counter{font-size:.8rem;background:#e8f0e7;color:#36584a;padding:4px 9px;border-radius:5px;font-weight:700;white-space:nowrap}
+.cd-stage-tools{display:flex;gap:10px;align-items:end;flex-wrap:wrap}
+.cd-stage-tools .ka-field{flex:1;min-width:0}
+.cd-stage-tools select{width:100%;min-width:0}
+.cd-arrows{display:flex;gap:7px;flex:0 0 auto}
+.cd-arrows button{background:#f4f8f2;border:1px solid #b6ceba;color:#2f5c49;border-radius:6px;padding:10px 13px;font:600 .83rem system-ui;cursor:pointer;min-height:42px}
+.cd-arrows button:disabled{opacity:.48;cursor:default}
+.cd-timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.cd-timeline button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:3px;border:1px solid #cbded0;background:#f6f8f4;color:#375a49;border-radius:7px;padding:10px 12px;min-height:62px;cursor:pointer}
+.cd-timeline button span{font-size:.8rem;font-weight:800}
+.cd-timeline button strong{font-size:.79rem;line-height:1.4}
+.cd-timeline button.active{border-color:#315f4c;background:#315f4c;color:white}
+.cd-timeline button:not(.active):hover,.cd-position:hover{background:#e9f1e7}
+.cd-stage-summary{padding:16px;background:#f0f5ed;border:1px solid #d4e2d3;border-radius:9px;display:grid;gap:6px}
+.cd-stage-summary p{max-width:100ch}
+.cd-dossier .cd-subhead{color:#284b3b;font-size:1.06rem;margin-top:1px}
+.cd-evidence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cd-evidence-card{display:grid;grid-template-rows:auto auto 1fr;gap:10px;padding:15px;border:1px solid #d4e0d3;border-radius:8px;background:#fff}
+.cd-evidence-card h4{font-size:1rem;color:#214c3b}
+.cd-evidence-card>div+div{border-top:1px solid #d9e5d8;padding-top:9px}
+.cd-evidence-card span,.cd-position-assessment b{font-size:.77rem;font-weight:800;color:#466f5c;display:block;margin-bottom:3px}
+.cd-evidence-card p,.cd-context-grid p{font-size:.91rem}
+.cd-position-list{display:grid;gap:9px}
+.cd-position{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:13px;text-align:left;color:#254639;border:1px solid #c4d5c5;border-radius:8px;background:#f9fbf7;cursor:pointer}
+.cd-position:has(svg){grid-template-columns:100px minmax(0,1fr) auto}
+.cd-position .ka-planets{width:100px;height:auto;margin:0}
+.cd-position.active{border:2px solid #487c64;padding:12px;background:#eaf3e7}
+.cd-position strong{display:block;font-size:1rem;margin-bottom:3px}
+.cd-position-claim,.cd-position-assessment{display:block;font-size:.88rem;line-height:1.45}
+.cd-position-assessment{margin-top:7px;border-top:1px solid #d5e1d3;padding-top:6px}
+.cd-arrow{font-size:1.5rem;color:#4c7662}
+.cd-profile{padding:16px;background:#f7faf5;border:1px solid #d6e4d6;border-radius:8px;display:grid;gap:8px}
+.cd-selected-claim{font-size:.92rem;color:#496659}
+.cd-profile .ka-textblock{font-size:.91rem}
+.cd-context-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cd-context-grid article{background:#f6f8f4;border:1px solid #dbe5d9;border-radius:8px;padding:15px;display:grid;gap:7px}
+.cd-context-grid article+article{background:#fcf8ee;border-color:#e9debe}
+.cd-disclosure{border:1px solid #cedfd0;border-radius:7px;background:white;padding:11px 13px}
+.cd-disclosure summary{font-weight:700;color:#315f4c;cursor:pointer}
+.cd-disclosure p{margin-top:10px}
+.cd-note{color:#52685a;font-size:.8rem}
+.cd-dossier a:focus-visible,.cd-dossier button:focus-visible,.cd-dossier summary:focus-visible,.cd-dossier select:focus-visible{outline:3px solid #3d755d;outline-offset:3px}
+@media(max-width:760px){
+ .cd-dossier{padding:14px;gap:12px;scroll-margin-top:115px}
+ .cd-timeline{display:none}
+ .cd-evidence,.cd-context-grid{grid-template-columns:1fr}
+ .cd-position:has(svg){grid-template-columns:64px minmax(0,1fr) auto;gap:8px}
+ .cd-position .ka-planets{width:64px}
+ .cd-stage-tools{display:grid;grid-template-columns:1fr}
+ .cd-arrows{justify-content:space-between}
+ .cd-jump a{flex:1 1 43%;text-align:center;min-height:38px;display:grid;place-items:center;padding:6px}
+ .cd-position strong{font-size:.95rem}
+ .cd-position-assessment,.cd-position-claim{font-size:.85rem}
+ .cd-profile{padding:12px}
+}
+@media(prefers-reduced-motion:reduce){.cd-dossier *{scroll-behavior:auto!important}}
+.cd-comparison-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:13px;align-items:start}
+.cd-profile{scroll-margin-top:122px}
+.cd-profile-arguments{display:grid;gap:0}
+.cd-actors{border-top:1px solid #dce8dc;padding-top:9px;font-size:.88rem}
+.cd-actors strong{color:#365f4b;display:block;margin-bottom:5px}
+.cd-actors .cd-note{display:block;margin-top:5px}
+.cd-back{display:none}
+@media(max-width:900px){.cd-comparison-layout{grid-template-columns:1fr}.cd-back{display:inline-block;color:#315f4c;font-weight:600;font-size:.86rem}.cd-profile{scroll-margin-top:115px}}

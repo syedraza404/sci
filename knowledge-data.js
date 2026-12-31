@@ -338,3 +338,534 @@ const KA_GLOBAL_PROBLEMS=[
 ['egypt','Scribal mathematics and practical reckoning','How do practical tasks become teachable mathematical procedures?','egypt.number'],
 ['babylon','Celestial periodicity','How can specialists compute recurrent celestial phenomena from observations?','babylon.world']
 ];
+
+// Expanded explanatory paragraphs for instrument, institutional and circulation detail records.
+{
+ const detail={
+ "i0": [
+  "A geometrical model can be manipulated while observing the actual sky, allowing practical problems of time and position to be worked through using the same instrument.",
+  "The instrument depends on precise graduation and projection as well as knowledge of how to align and read it. Access therefore requires collaboration among makers and users who acquire specialist skills.",
+  "A reading depends on the accuracy of the scales and appropriateness of the projection to the observer's location. Its successful use cannot independently establish the physical arrangement of planets."
+ ],
+ "i1": [
+  "Repeated visual observations of previously inaccessible appearances change the types of claims that astronomers can compare, including the shape and illumination of bodies and their relative motions.",
+  "Optical manufacturing, access to suitable lenses and practice in recognizing artifacts determine whose observations become credible. Drawings, descriptions and repeated viewing help communicate results to others.",
+  "An enlarged appearance has to be distinguished from distortions created by the optical system. Even reliable images may be predicted by different rival models, requiring independent tests."
+ ],
+ "i2": [
+  "The tables turn accumulated observations and mathematical relations into reusable computational resources, allowing astronomers to appraise predictions for a particular date or location.",
+  "Their maintenance depends on people who observe, calculate, copy and update parameters. Users must understand both the written conventions and the conditions under which a table can be applied.",
+  "Correct predictions are evidence of calculational adequacy rather than an automatic demonstration of the assumed motions. Errors can arise through outdated parameters, transcription or inaccurate observations."
+ ],
+ "i3": [
+  "The balance allows changes in solid materials and gases to be related through a common measurable quantity, changing which chemical explanations can be compared systematically.",
+  "Reliable comparison requires trained operators, calibrated weights and apparatus suited to retaining the relevant substances. Laboratories with different material resources may have unequal capacity for precise measurement.",
+  "Mass accounting refers to a defined system and depends on whether material has entered or left it during the reaction. Careful procedure and attention to gaseous products are therefore essential."
+ ],
+ "i4": [
+  "Separating gaseous products from the surrounding atmosphere allows their properties to be compared through experiments, contributing to the formation of pneumatic chemistry.",
+  "Glassworkers and chemists must construct vessels and handle samples consistently so that materials can be transferred and investigated instead of immediately dispersing into ordinary air.",
+  "A sample collected over water may differ from what was originally generated because of dissolution or reaction. The chemical identity and role of the recovered material require additional tests."
+ ],
+ "i5": [
+  "Specimens brought into a shared location make geographical comparisons possible and provide material for arguments about classification, variation and historical relationships.",
+  "Collectors, preparators, taxonomists and local intermediaries contribute different forms of labor to a collection. Institutions determine which specimens are preserved, labeled and accessible for subsequent investigation.",
+  "A collection reflects choices about what is worth collecting and whose records are preserved. Patterns inferred from it must be interpreted alongside gaps in coverage and the circumstances in which materials were acquired."
+ ],
+ "i6": [
+  "Statistical representation allows researchers to connect the inheritance of individual factors with measurable patterns of variation in populations over time.",
+  "Researchers need mathematical training, reliable measurement and access to comparable data. Journals and professional communities help establish the conventions through which a model can be evaluated.",
+  "Different assumptions can yield similar statistical patterns. Establishing a causal process requires independent evidence about the inheritance, population history or conditions represented in the model."
+ ],
+ "i7": [
+  "Sequences make it possible to compare variation using standardized information about molecular material, extending the evidence available for reconstructing population relationships.",
+  "Specialist sample preparation, laboratory facilities, analysis software and curated repositories contribute to the production and interpretation of sequence data. These resources determine which organisms and populations can be studied.",
+  "An inferred relationship depends on the origin and coverage of the sampled sequences and assumptions of the analytical model. Molecular data do not automatically settle every feature of a population's history."
+ ],
+ "i8": [
+  "Magnification brings cellular and microbial structures into a range accessible to direct visual comparison, changing what can count as observable biological evidence.",
+  "Preparing a specimen and using suitable illumination and lenses require practical skills. Shared images and descriptions help different laboratories scrutinize the features identified by an observer.",
+  "The preparation technique may alter a specimen or make some structures more visible than others. Identifying an organism or structure is only one part of establishing its causal role."
+ ],
+ "i9": [
+  "Culturing an organism under specified conditions allows investigators to examine its characteristics and reproducibly compare samples that would otherwise be difficult to distinguish.",
+  "Reliable cultivation involves specialized materials and training in preparation, handling and avoiding contamination. Institutional facilities shape which organisms can be investigated safely and consistently.",
+  "Cultivation favors organisms that can reproduce under the chosen conditions. A controlled isolate may not reproduce the complex relations among microbes, hosts and environments in naturally occurring illness."
+ ],
+ "i10": [
+  "Mapping cases can reveal spatial regularities and help investigators relate illness to water sources, housing, workplaces or other features of the distribution of exposure.",
+  "Constructing a map depends on records, local investigation, geographical knowledge and the reliable identification of cases and their circumstances. These resources are often distributed unequally across communities.",
+  "A map makes an association visible, but different mechanisms can produce similar spatial patterns. Establishing a particular route of transmission requires comparative information about actual exposures."
+ ],
+ "i11": [
+  "By measuring thermal changes within a defined apparatus, researchers can compare energy transfers in chemical and physical transformations that differ in their other characteristics.",
+  "Calibration requires knowledge of the materials and thermal properties of the apparatus, consistent sample preparation and carefully reproduced procedures. Reliable instruments extend the comparability of results across laboratories.",
+  "The observed temperature change must be related to the relevant heat capacities and exchanges with the surroundings. Results become unreliable if important losses or calibration errors are ignored."
+ ],
+ "i12": [
+  "By specifying work input and observing changes in temperature, the apparatus makes the proposed equivalence of thermal and mechanical processes quantitatively appraisable.",
+  "Construction and operation require cooperation between instrument makers and skilled experimenters who can measure quantities and estimate losses. The resulting precision is part of the experimental argument.",
+  "Heat exchanged with the surroundings and with the apparatus itself must be distinguished from the effect under study. Repetition and comparison are necessary to assess whether apparent equivalence is robust."
+ ],
+ "i13": [
+  "Distinct frequencies are transformed into visible or measurable patterns against which theoretical predictions about light and matter can be tested systematically.",
+  "Optical specialists, instrument manufacturers and researchers develop techniques for measuring and comparing spectra. The credibility of an identification depends on the way the apparatus is calibrated and used.",
+  "Instrumental artifacts, overlapping lines and errors of interpretation can obscure the signal. A successful spectral prediction also need not establish a unique physical explanation of the processes producing it."
+ ],
+ "i14": [
+  "Detector designs turn interactions that cannot be observed directly into measurable signals from which distributions and event characteristics can be reconstructed.",
+  "Teams of engineers, technicians, experimentalists and analysts sustain the hardware, calibration procedures and computation required to produce usable records and evaluate their uncertainty.",
+  "A reconstructed event is an inference from a particular instrument response, not an unmediated view of the original interaction. The background and detector performance must be incorporated into the interpretation."
+ ],
+ "i15": [
+  "Depth measurements taken along survey paths can be assembled into representations of ridge systems, trenches and other underwater features. The ocean basin becomes a continuous geographical object of inquiry.",
+  "Reliable surveys require access to ships, navigation techniques and skilled teams who can collect and process signals over extended periods. Funding determines which regions receive independent and repeated coverage.",
+  "Depth inference requires assumptions about sound propagation and knowledge of the ship's location. Sparse measurements can miss features, and an accurate map still requires geological interpretation."
+ ],
+ "i16": [
+  "Magnetic profiles allow relationships between measured variations, ridge locations and the known history of field reversals to be compared across sections of the ocean floor.",
+  "Survey teams coordinate precise location, instrument readings and the correction and sharing of measurements. Laboratory and field specialists contribute distinct expertise to the interpretation of anomalies.",
+  "The existence of an anomaly does not identify its cause by itself. Different geological structures and external magnetic influences must be evaluated before relating a recorded pattern to seafloor history."
+ ],
+ "i17": [
+  "Timing and characteristics of the signals at different stations provide evidence about the location and mechanism of a disturbance and the material through which waves propagate.",
+  "Continuous networks rely on reliable timekeeping, maintenance and protocols for sharing measurements. Geophysical analysis combines observations collected under different local conditions.",
+  "The distribution of stations affects which events can be identified and how precisely their location can be estimated. Inferences about Earth's interior depend on additional mathematical assumptions."
+ ],
+ "i18": [
+  "A computer can execute formal representations repeatedly and at scale, enabling researchers to examine models and explore problems beyond the practical limits of manual calculation.",
+  "Hardware design, software development, funding and specialized training are required to build useful computational tools. Access to equipment and infrastructure conditions the problems available to investigators.",
+  "A calculation is constrained by the model, data and algorithm supplied to the machine. Computational feasibility and numerical outputs must be distinguished from empirical validity or adequate representation of the problem."
+ ],
+ "i19": [
+  "Standardized sets of tasks make it possible to compare systems under defined evaluation conditions and orient research toward measurable performance goals.",
+  "Dataset construction requires decisions about examples, labels and relevant outcomes, often through contributions from many data workers and research organizations. Maintaining the benchmark adds further institutional labor.",
+  "Performance reflects the selected task and evaluation procedure. Overlap with training material, unrepresentative data and metrics that obscure uneven error can limit the conclusions drawn from a high score."
+ ],
+ "i20": [
+  "Parallel computation makes large-scale training and experimentation feasible, allowing new research programs to emerge around architectures and data quantities previously difficult to use.",
+  "The infrastructure depends on hardware acquisition, power, cooling, maintenance and specialized software engineering. Unequal access to these resources changes the organization of computational research.",
+  "Greater computational capacity facilitates particular operations but does not establish that the resulting system is reliable or beneficial. Its practical effects depend on training choices, evaluation and the institutions controlling deployment."
+ ],
+ "i21": [
+  "Worked problems illustrate the procedures available for practical calculation and show how specialist skills could be organized into teachable exemplars.",
+  "Scribal training involves mastering notation and conventional procedures within a restricted educational and administrative setting. The surviving material is a product of that specialized activity.",
+  "The example documents particular cultivated practices of reckoning rather than the complete distribution of mathematical knowledge across ancient Egypt. The wider context must be reconstructed from other evidence."
+ ],
+ "i22": [
+  "Accumulated numerical records make recurrent celestial phenomena available for comparison and calculation across extended periods, enabling techniques to be refined over generations.",
+  "Long-term recordkeeping depends on trained scribes, institutions supporting observation and the preservation and reproduction of tablets. Competence in specialist writing is essential to the activity.",
+  "Surviving tablets are only part of the observational and computational work conducted within those communities. Regular prediction can be studied without assuming that it entails a particular physical description of the cosmos."
+ ],
+ "i23": [
+  "Arranging rods in positions gives mathematical operations a manipulable material representation, allowing place-value relations and intermediate steps to be made visible to experienced users.",
+  "The skill is reproduced through examples, specialist instruction and practical settings in which reliable calculation matters. Material tools become effective through learned conventions about their arrangement.",
+  "Reconstructing a procedure from a surviving written account may not capture the variety of actual material practice. The instrument's use should be understood in its historical setting."
+ ],
+ "i24": [
+  "Repeated reproduction of a carved text makes it possible to circulate stable copies for reference and teaching without individually rewriting every copy.",
+  "Carving blocks, producing paper and distributing books depend on specialized labor and economic and institutional support. Publishers and patrons help determine which materials have the widest circulation.",
+  "Multiplication does not determine who can read or obtain the texts, and errors in the block can be reproduced across many copies. The effects of printing vary with its social organization."
+ ],
+ "i25": [
+  "Precision measurement creates a basis for comparing celestial calculations with observations and evaluating proposals to revise inherited geometrical devices.",
+  "Patronage brings instruments, makers, astronomical specialists and assistants together, allowing long-term observations that are difficult to sustain through individual effort.",
+  "Increased positional accuracy can reveal deficiencies of a model but may not distinguish arrangements giving the same relative positions. Physical and mathematical appraisal remain distinguishable."
+ ],
+ "i26": [
+  "Records relate recurrent celestial cycles to calendrical calculations and specialist practices of coordinating ritual and political activity across time.",
+  "Producing and interpreting the records requires mastery of notation and associated traditions within particular courtly and ritual settings. More widespread forms of reckoning are less visible in surviving elite records.",
+  "Modern interpretations depend on the uneven survival and readability of written and monumental evidence. Conclusions about one calendrical or ritual practice should not be generalized to every community."
+ ],
+ "i27": [
+  "The arrangement and material properties of cords preserve numerical relations in a form suitable for administrative accounting and the coordination of distributed activities.",
+  "Specialists acquire practical conventions for constructing and interpreting the records, within administrative networks that gather information about communities and resources.",
+  "Numerical structures are relatively well understood, but broader proposals about encoding narrative or categorical information involve continuing research and should not be treated as settled."
+ ],
+ "i28": [
+  "Astronomical manuscripts connect calculations of celestial events with teaching, religious timekeeping and other practical activities sustained through scholarly networks.",
+  "Copyists, teachers and libraries contribute to creating and circulating texts, while access depends on local educational relationships and the preservation of collections.",
+  "A surviving manuscript documents particular forms of learned activity and circulation; it cannot reveal every local practice or establish how all readers understood the text."
+ ],
+ "i29": [
+  "The mathematical treatment of series and approximations enables specialists to refine astronomical and numerical reasoning and articulate increasingly detailed justifications.",
+  "Textual commentary and teaching lineages preserve worked arguments, procedures and the skills required to interpret them. Specialist language and access to instruction influence circulation.",
+  "Similar mathematical constructions elsewhere provide a basis for comparison, but independent development and documented borrowing must be distinguished through specific historical evidence."
+ ],
+ "i30": [
+  "The calendar creates an authoritative public schedule through the choice, coordination and implementation of mathematical parameters and observational standards.",
+  "Specialist officials, translators and practitioners cooperate in the astronomical bureau, supported by court resources and subject to the political responsibilities of official timekeeping.",
+  "A selected calculation can be incorporated through institutional decisions without requiring uniform assent to its earlier cosmological context. Accuracy, jurisdiction and political legitimacy remain distinct considerations."
+ ]
+};
+ const fields=["consequence","access","limit"];
+ for(const record of KA_INSTRUMENTS){
+  const ex=detail[record.id];
+  if(ex)fields.forEach((field,i)=>record[field]+=' '+ex[i]);
+ }
+}
+{
+ const detail={
+ "s0": [
+  "These institutions create a practical demand for people able to maintain records and calculate quantities involved in the management of property, supplies and labor.",
+  "Training makes procedures recognizable and repeatable by having students learn notation and work through established examples of problems encountered in administrative life.",
+  "Correctness can be judged by comparing a result with a known exemplar or its usefulness in an actual reckoning task, tying recognized competence to reliable procedural work.",
+  "Specialist writing and calculation are unevenly distributed social resources. Surviving evidence of scribal education cannot be treated as a comprehensive picture of common knowledge."
+ ],
+ "s1": [
+  "Maintaining records over long periods requires material support, trained personnel and institutions with reasons to preserve calculations and interpretations across generations.",
+  "Collections of tablets supply models and observations that subsequent scholars can copy, compare, reinterpret and extend through specialist practices.",
+  "Regularities in sequences of observations can be assessed against established calculational methods, while interpretive traditions supply criteria relevant to particular types of scholarly work.",
+  "The ability to read, produce and retain technical records depends on training and positions within the temple, court or other learned communities. Unequal preservation also conditions modern historical knowledge."
+ ],
+ "s2": [
+  "Intellectual activity takes place across heterogeneous settings rather than within a single ancient organization. Material and social support for teachers makes the sustained transmission of technical arguments possible.",
+  "Learners acquire concepts and methods through engagement with arguments, formal problems and transmitted texts. Different schools reproduce their approaches through teaching and continuing criticism.",
+  "What counts as satisfactory justification varies among mathematical demonstration, philosophical reasoning and the interpretation of phenomena. These standards can overlap without being identical.",
+  "Access depends on the social arrangements of particular cities and schools and the ability to participate in literate and learned traditions. Their histories should not be generalized into an undifferentiated ancient public."
+ ],
+ "s3": [
+  "Patrons finance and encourage the movement of books, specialists and technical expertise, while markets and households also participate in their production and circulation.",
+  "Translators reconstruct arguments and specialist vocabularies, after which scholars use the texts as the basis of criticism, new calculations and theoretical development.",
+  "A translation can be appraised for its accuracy and conceptual adequacy, while newly available mathematical and medical problems become subjects of independent investigation.",
+  "Competence in several languages and access to manuscripts and patronage shape the opportunities available to different participants. The network cannot be reduced to a single religious or ethnic identity."
+ ],
+ "s4": [
+  "The state has a practical interest in accurate calendars, while printing and learned communities create channels through which technical resources can circulate more widely.",
+  "Records, worked calculations and texts permit specialist methods to be transmitted through bureaucratic responsibilities and scholarly teaching rather than recreated from scratch.",
+  "Calculations may be tested through comparisons with observed events, while the competence of officials is also judged through their performance of recognized administrative duties.",
+  "Political appointments and unequal access to training condition whose judgments have official force. Commercial and institutional circulation can make texts available beyond particular offices without erasing these inequalities."
+ ],
+ "s5": [
+  "Scholarly activity rests on relationships that sustain the time, language training and material conditions needed for continued philosophical inquiry.",
+  "Successive commentators develop inherited definitions and distinctions, producing intellectual lineages through argument, teaching and careful engagement with rival positions.",
+  "The validity of a proposed cognition or inference is evaluated using explicit criteria and counterarguments, with significant differences among philosophical approaches.",
+  "Access to specialist linguistic education and recognized teachers varies with social position and institutional circumstances. The circulation of arguments can exceed a single lineage while participation remains differentiated."
+ ],
+ "s6": [
+  "Corporate privileges provide universities with continuity as institutions of study, and relationships with ecclesiastical and political authorities supply resources and constraints for intellectual life.",
+  "Standardized teaching and formal debate organize how students acquire intellectual techniques and demonstrate competence in different fields through successive stages of training.",
+  "Appraisal involves established textual and doctrinal standards as well as the reasoning displayed through disputation and demonstration. Their relationship varies across subjects and locations.",
+  "Recognized qualifications and institutional membership distribute legitimacy unevenly. Admission and teaching authority are conditioned by status, gender and jurisdiction, alongside the intellectual standards of particular communities."
+ ],
+ "s7": [
+  "The observatory draws diverse specialists and expensive resources into one program, allowing sustained observation, mathematical reconstruction and collaboration beyond the means of a single scholar.",
+  "Repeated measurements and comparisons support the construction of tables, while theoretical criticism of inherited geometrical constructions becomes a practice shared among astronomers.",
+  "Precision supplies constraints on acceptable calculations, alongside mathematical demonstrations and arguments about the physical credibility of the structures used to produce them.",
+  "Political patronage gives the work material stability but also makes it dependent on support and continuity. Specialist skill and access to the institution condition who can contribute to its recognized results."
+ ],
+ "s8": [
+  "The production of records and inscriptions is connected to the needs and authority of courtly and ritual organizers who commission and sustain specialist labor.",
+  "Training preserves conventions for recording quantities, dates and events, connecting scribal calculation to practical and ritual activity through recurring procedures.",
+  "Recognized calendrical knowledge requires competence in the specialist representation and interpretation of recurring events within the community's institutions of authority.",
+  "Surviving evidence is concentrated in particular settings and does not necessarily document the knowledge and work of all social groups. Modern reconstruction must account for selective preservation."
+ ],
+ "s9": [
+  "Roads, officials and labor systems make possible the gathering and transmission of information required for managing resources across a politically integrated territory.",
+  "Specialists translate local information into records used for accounting and administration, reproducing knowledge through practical routines and learned material conventions.",
+  "The value of records depends on their capacity to support reliable comparison, allocation and communication across administrative settings. Verification has a concrete place in maintaining coordination.",
+  "The knowledge system is connected to the asymmetrical relationships of imperial administration. Local expertise may be incorporated into a broader network without giving communities equal authority over its uses."
+ ],
+ "s10": [
+  "Manuscript collections depend on resources for acquiring, copying and preserving texts and on scholarly relationships extending beyond a single city or library.",
+  "Teaching and commentary connect available texts to living intellectual practices, enabling learners and travelers to extend the circulation and interpretation of specialized resources.",
+  "Recognition rests on demonstrated command of authoritative scholarship and the ability to apply learned reasoning to relevant legal, religious and practical questions.",
+  "Access to books and teachers depends on particular households and educational relationships, and the historical preservation of those collections is uneven. Disruptions of the networks affect what is known today."
+ ],
+ "s11": [
+  "The sustained study of astronomy and calculation draws on the continued availability of learned resources and relationships that support specialized training.",
+  "Commentarial work makes inherited techniques available for modification, mathematical justification and practical calculation within historically specific linguistic traditions.",
+  "Appraisal involves the ability to derive or explain a procedure and use it to obtain reliable mathematical or astronomical results. Technical innovations become recognizable within the tradition through these shared criteria.",
+  "Participation requires mastery of specialized language and procedures through appropriate teachers. Evidence of the full organization of these institutions is more limited than that of surviving mathematical texts."
+ ],
+ "s12": [
+  "Political authority allocates offices, equipment and responsibilities for a calendar that structures public and ritual time. Reform therefore requires resources and cooperation across specialist roles.",
+  "Translated methods, long-term observations and computational procedures become incorporated into repeated routines of recalculation, compilation and dissemination.",
+  "Rival procedures can be compared through observable astronomical events, yet official adoption also requires decisions by political and administrative authorities.",
+  "Appointment processes and interactions among specialists of different linguistic and religious backgrounds determine whose technical judgments acquire lasting institutional force."
+ ],
+ "s13": [
+  "Court support provides positions, instruments and access to scholarly contacts, allowing some practitioners to accumulate observations and pursue mathematical problems over extended periods.",
+  "Records and arguments circulate through employment relationships, correspondence and publications, making findings available for comparison beyond their original site of production.",
+  "Precision measurements and mathematical calculations are scrutinized through specialist connections, while patronage and recognized competence also influence participation and credibility.",
+  "Access to material resources and employment varies substantially by court and academy. Political and confessional relationships may enable inquiry in one setting while constraining it elsewhere."
+ ],
+ "s14": [
+  "A chartered body and the resources of members support sustained meetings and exchange, while printing makes particular forms of experimental communication available to a wider readership.",
+  "Reports and demonstrations allow researchers to present procedures and findings, revise claims in response to criticism and build a cumulative record of inquiries.",
+  "Collective scrutiny develops through communication of observations and judgments about what can be replicated or reliably witnessed. These practices and their norms evolve historically.",
+  "The organization of fellowship and publication differentiates formal participation from other forms of intellectual and practical labor. Wealth, gender and social connections influence access and recognition."
+ ],
+ "s15": [
+  "Medical and commercial work create demand for the handling and transformation of materials, while workshops and patrons provide spaces, equipment and supplies for investigation.",
+  "Recipes and procedures transmit practical techniques, and apprenticeship develops tacit skills that cannot always be recovered from written instructions alone.",
+  "The ability to produce repeatable changes under relevant conditions provides a practical criterion of success. Increasing attention to quantitative accounting introduces further standards of comparison.",
+  "Access to expensive materials and specialized instruction shapes the capacity to perform experiments. Occupational status and gender can affect whether practical labor becomes publicly acknowledged expertise."
+ ],
+ "s16": [
+  "Academies and educational institutions provide recurring opportunities to share experiments, agree on terms and publish or teach the results to new generations of researchers.",
+  "Reproduction requires the establishment of a recognizable technical language alongside repeatable experimental procedures. Textbooks and translations make this combined practice portable across settings.",
+  "Researchers compare material transformations and quantities within a systematic vocabulary, and educational and editorial processes contribute to selecting authoritative formulations.",
+  "The capacity to standardize names and teach them gives particular communities influence over what classifications appear legitimate. Alternative vocabularies may lose institutional standing despite their historical usefulness."
+ ],
+ "s17": [
+  "Collection building requires sustained financial and logistical support, with many materials obtained through travel, collecting partnerships and the unequal relationships associated with empire.",
+  "Specialists turn specimens and their recorded circumstances into comparable objects through preservation, labeling and arrangements of classification and storage.",
+  "The credibility of comparisons depends on whether identification and provenance can be evaluated, and on how consistently characteristics are recorded across specimens.",
+  "Institutions and collectors exercise control over what materials are gathered, whose classifications matter and which collections are available. The contributions of local labor and knowledge are not always visible in the final record."
+ ],
+ "s18": [
+  "Specialized environments make it possible to maintain organisms, carry out repeated generations of experimental work and provide researchers with mathematical and laboratory resources.",
+  "Crossing experiments, shared methods of recording variation and statistical investigation allow researchers to reproduce, criticize and extend findings across research groups.",
+  "A hereditary explanation can be tested against observed segregation, variation and population distributions, with different types of evidence answering distinct questions.",
+  "Long experimental schedules and access to organisms, equipment and specialized training restrict the range of problems that can be studied. Institutional support shapes the scale and continuity of research."
+ ],
+ "s19": [
+  "Public funding and administrative authority enable officials to collect records, inspect conditions and coordinate interventions that individual practitioners could not implement alone.",
+  "The same procedures that document health conditions can organize ongoing interventions, linking routine classification and public communication to the maintenance of built environments.",
+  "Observed changes in disease rates provide criteria for appraisal, but policy effectiveness is also assessed in relation to practical priorities and political judgments. Those standards must be distinguished from causal confirmation.",
+  "Unequal living conditions influence exposure and the information that enters official records. The political distribution of authority affects which communities receive resources and who participates in decisions."
+ ],
+ "s20": [
+  "The concentration of resources into a specialized research organization supports the production of microbial knowledge and its application to practical medical problems over time.",
+  "Researchers reproduce skills through laboratory instruction, cultivation, controlled experiments and collaboration with clinical and public health institutions.",
+  "Results are appraised through repeatable demonstrations, comparisons with clinical outcomes and specialized communication of procedures. Each kind of evidence supports somewhat different claims.",
+  "The organization of specialized expertise affects access to training and interventions. The circulation of methods through colonial systems also joins empirical work to unequal political relationships."
+ ],
+ "s21": [
+  "Demands for engineers give educational institutions sustained opportunities to develop apparatus, mathematical tools and curricula, linking technical inquiry to practice.",
+  "Students learn to work through calculations, construct or interpret technical designs and compare measured behavior with formal expectations under standardized conditions.",
+  "Successful design and reliable measured performance are criteria that connect mathematical reasoning to practical consequences, while theoretical analysis can identify general limits.",
+  "Credentials define who is recognized as a professional, and facilities condition the scale and kind of problems available for practical study. Technical authority becomes institutionally organized."
+ ],
+ "s22": [
+  "Laboratories provide the time, equipment and professional organization needed to conduct precision experiments and maintain long-term research programs.",
+  "Standardized apparatus, instrument maintenance and documented procedures make observations comparable across sessions and researchers, while publications transmit results for criticism.",
+  "Claims gain strength when identifiable sources of error are controlled and empirical records can be systematically compared with mathematical expectations and independent findings.",
+  "The specialization of laboratory work creates roles with differentiated access to resources and recognition. Professional and organizational structures influence which projects receive scientific attention."
+ ],
+ "s23": [
+  "Research institutes concentrate mathematical and experimental expertise and provide resources for exchanging problems and arguments among specialists in different places.",
+  "Seminars and correspondence permit reformulations to be developed, tested against common problems and transmitted to emerging generations of theoretical physicists.",
+  "Researchers compare numerical consequences with observations and critically evaluate the formal consistency and interpretive commitments of rival approaches.",
+  "The capacity to study within these networks depends on appointments, travel and fellowship support, while persecution and political disruption can force exclusion and migration."
+ ],
+ "s24": [
+  "Invited meetings bring geographically dispersed specialists into face-to-face discussion under arrangements made possible by private and institutional resources.",
+  "Researchers exchange calculations and questions through presentations and discussion, making disagreements more explicit and identifying shared problems for further inquiry.",
+  "A meeting can clarify areas of consensus and dispute through expert criticism, but participation and prestige are not substitutes for subsequent technical or experimental appraisal.",
+  "The invited format concentrates recognition among a selected group, whose composition reflects professional hierarchies, international relationships and inequalities of access."
+ ],
+ "s25": [
+  "The acquisition, operation and coordination of ships and instruments require substantial organizational resources, making marine research a long-term collective enterprise.",
+  "Researchers gather observations along multiple routes, construct maps and profiles from them and circulate the records across specialized research groups.",
+  "Independent forms of geophysical data can be appraised by testing whether they support a mutually consistent account of underwater structures and large-scale geological change.",
+  "The availability of ships, datasets and specialist expertise influences which regions and problems can be investigated. The distribution of credit may obscure the labor involved in producing records."
+ ],
+ "s26": [
+  "Coordinated large-scale observation requires national institutions and the capacity to align activities across political jurisdictions and different measurement environments.",
+  "Shared standards and communication make it possible to combine observations collected by separate groups, expanding the scale of the phenomena subject to systematic comparison.",
+  "Agreement across independently organized measurements gives researchers stronger constraints than any local record. Appraisal depends on verifying that methods and categories are comparable.",
+  "Not all participants command equivalent equipment, funding or ability to share information. International cooperation organizes collective work while reflecting existing geopolitical inequalities."
+ ],
+ "s27": [
+  "The organization mobilizes resources beyond a single laboratory or national institution, supporting experimental infrastructure whose design and maintenance require extensive coordination.",
+  "Scientific work depends on engineers, technicians and researchers coordinating instruments, software, calibration and analysis protocols within collaborations that operate over extended periods.",
+  "Appraisal integrates model predictions with detailed understanding of detector response, statistical uncertainty and procedures for collective scrutiny and agreement on results.",
+  "Large facilities create new opportunities for participation alongside organizational boundaries governing access, roles and authorship. Public and institutional funding decisions shape the scope of research."
+ ],
+ "s28": [
+  "Scarce computing capacity and grant priorities shape the projects available to researchers, while university appointments and graduate education create a longer-term specialized workforce.",
+  "Software, worked demonstrations and publications transmit both conceptual approaches and practical skills through research groups, teaching and comparison with other laboratories.",
+  "Appraisal may involve formal correctness, the performance of demonstrations or systematic testing on specified tasks. These methods measure different aspects of computational competence.",
+  "Access to hardware and funding contributes to the visibility and development of particular research programs. Institutional priorities influence which types of intelligent activity researchers choose to formalize."
+ ],
+ "s29": [
+  "Large-scale training and deployment require substantial investment in hardware, data collection, infrastructure and labor, giving platform owners distinctive capacities to direct research.",
+  "Systems are created and updated through distributed work involving data, training, evaluation and user feedback, much of it occurring within organizational structures not open to public inspection.",
+  "Benchmarks and internal assessments create measurable criteria of performance, while business goals and safety considerations may lead institutions to prioritize different outcomes. Independent scrutiny supplies additional standards.",
+  "Control over infrastructure and data influences who can inspect, reproduce and deploy the systems. The organization of intellectual property and access affects scientific openness and broader public accountability."
+ ]
+};
+ const fields=["resources","reproduction","appraisal","authority"];
+ for(const record of KA_INSTITUTIONS){
+  const ex=detail[record.id];
+  if(ex)fields.forEach((field,i)=>record[field]+=' '+ex[i]);
+ }
+}
+{
+ const detail={
+ "r0": [
+  "The mathematical materials connect repeated celestial observation to techniques for identifying periodicities and computing future appearances.",
+  "Their incorporation involves the adaptation of numerical procedures to new research problems and representations as they enter Greek-speaking scholarly contexts.",
+  "The resulting mathematical work can employ inherited numerical relations while framing planetary motions through a distinct approach to geometry and explanation.",
+  "The map establishes the geographical orientation of a broad historical relationship. The provenance and route of particular records require more specific documentary evidence."
+ ],
+ "r1": [
+  "The translated works furnish established technical problems, systematic arguments and procedures for calculating, explaining and treating natural phenomena.",
+  "Translators work between languages, reconcile manuscripts and reconstruct the meaning of specialized concepts under patronage and within active scholarly communities.",
+  "The newly available materials are examined critically and become resources for indigenous mathematical and medical research, enabling novel arguments rather than an unchanged repetition.",
+  "The displayed endpoints identify influential contexts of production and reception. The actual circulation of works may involve numerous locations, languages and successive versions."
+ ],
+ "r2": [
+  "Astronomical and arithmetical materials offer numerical methods and parameters useful for computation within different mathematical traditions.",
+  "Scholars render techniques intelligible within new languages and computational settings, developing adaptations suitable for the problems and conventions of local practitioners.",
+  "Numerical resources gain new roles in astronomy and calculation as they enter different traditions of teaching, writing and mathematical inquiry.",
+  "Claims about the movement of particular numerical or astronomical devices require distinctions among manuscripts, dates and intellectual lineages. The link represents a broader interaction."
+ ],
+ "r3": [
+  "These works preserve and extend mathematical, philosophical and medical inquiries, making earlier arguments and newer research available for study in Latin.",
+  "Translators and intermediaries negotiate specialist terminology and draw on multilingual contacts to make arguments intelligible to new audiences and scholarly institutions.",
+  "The translated works enter new curricular and doctrinal contexts, providing material for further commentary, criticism and adaptation to locally significant problems.",
+  "The mapped endpoints are representative of an extended process involving multiple regions and intellectual communities rather than a literal travel route followed by a particular work."
+ ],
+ "r4": [
+  "The materials enable students and scholars to engage technical problems in astronomy together with philosophical arguments about the physical structure of the heavens.",
+  "Teaching and textual transmission make translated works available through recognized educational programs, while commentary develops arguments in response to problems raised by readers.",
+  "The organization of inquiry within university curricula links mathematical and natural-philosophical questions with wider intellectual debates and institutional standards of legitimacy.",
+  "The map situates the circulation within representative sites of teaching and translation. Individual texts and arguments require their own documentary and geographical histories."
+ ],
+ "r5": [
+  "The circulated resources include records and problems inherited from earlier astronomy alongside the specialist skills needed to reconstruct computational and observational techniques.",
+  "Court patronage and the movement of scholars connect multiple locations of investigation, while teaching and correspondence sustain related mathematical programs.",
+  "At observatories and other sites the resources support new geometrical constructions, renewed observations and more detailed scrutiny of inherited planetary models.",
+  "The connection describes a broader scholarly network, not the exclusive origin of its intellectual techniques. Specific innovations can have different local and transregional histories."
+ ],
+ "r6": [
+  "Collections sustain activities in religious education, jurisprudence and mathematical and astronomical reckoning, preserving resources relevant to several kinds of scholarly work.",
+  "Traveling scholars, copyists and teaching relationships connect intellectual communities across routes also used for commerce, with manuscripts reproduced through local labor.",
+  "The materials are incorporated into particular educational and practical settings, where their circulation generates new commentary and uses rather than mere replication.",
+  "The line represents broad geographic connectivity. Identifying the origin and movement of a particular manuscript requires evidence from its contents, provenance and associated historical records."
+ ],
+ "r7": [
+  "Textual arguments preserve worked calculations and develop methods for refining the quantities relevant to astronomical practice.",
+  "Successive teachers and commentators examine, articulate and extend inherited reasoning within linguistic and specialist traditions that transmit mathematical competence.",
+  "The lineages develop detailed mathematical justifications and techniques for approximation, illustrating innovation within locally sustained problems and practices.",
+  "The route provides a schematic account of connections across a region. The relationship between two texts or specific individuals cannot be inferred from proximity or the mapped direction alone."
+ ],
+ "r8": [
+  "Technical resources concern the representation and prediction of celestial events and the numerical and instrumental methods needed to administer calendars.",
+  "Chinese scholars and Jesuit practitioners translate and adapt procedures through collaboration that is shaped by court requirements, language and competing political relationships.",
+  "Selected techniques are incorporated into official calendrical work, where comparative precision and institutional decisions give the resulting knowledge its practical authority.",
+  "The connection should be read as evidence of selective appropriation and co-production rather than a unilateral importation of an entire system of science or philosophy."
+ ],
+ "r9": [
+  "Material records organize quantities and other information useful to the administration of resources and responsibilities across an extended territory.",
+  "Administrative specialists and local communities participate through the movement of information and the maintenance of material records along networks of labor and communication.",
+  "Knowledge gathering becomes a component of political coordination, transforming local information into comparable records and linking it to the requirements of the larger imperial administration.",
+  "The map indicates representative relationships of administration and communication. It is not a reconstruction of the actual travel of a given record or specialist."
+ ],
+ "r10": [
+  "Surviving records demonstrate how numerical, calendrical and ritual concerns could be linked in different communities and provide material for systematic comparison.",
+  "The route is an analytical comparison undertaken through the interpretation of evidence from distinct settings; establishing particular historical connections needs a separate inquiry.",
+  "Comparable problems of coordinating dates and recurrent events can be investigated without assuming that the same procedures, meanings or institutions developed identically.",
+  "The two locations should be read as examples of distinct traditions, without interpreting their graphic connection as a claim about a directional path of transmission."
+ ],
+ "r11": [
+  "Records of positions and especially discrepancies related to Mars create mathematical problems that can be investigated through successive theoretical and observational work.",
+  "Access to Tycho's observations depends on the institutional and personal arrangements of court astronomy, and their significance becomes discussable through the mathematical arguments Kepler publishes.",
+  "The comparison of calculations against unusually precise records motivates revision of orbital geometry, connecting shared observations with new standards of evidential appraisal.",
+  "The line highlights an important relationship among representative research settings. Observations, scholarly relationships and mathematical techniques circulated through a larger set of institutions."
+ ],
+ "r12": [
+  "Texts and visual and experimental reports let observations and arguments travel beyond their original site, permitting researchers to assess claims through published representations.",
+  "Correspondents, editors and printers help assemble accounts and make descriptions of demonstrations available to audiences with the relevant specialist training.",
+  "Learned publication allows criticism and comparison across locations while creating new questions about how far a written account can establish the credibility of a distant observation.",
+  "Printed and interpersonal networks overlap but differ in reach and access. Mapped connections represent wider circulation rather than identifying every participant or correspondence."
+ ],
+ "r13": [
+  "Investigators share findings about the properties of distinct airs and the apparatus and procedures used to produce, collect and compare them.",
+  "Experiments and descriptions circulate among learned societies, travelers and laboratories, while particular local vocabularies shape how a communicated result is interpreted.",
+  "Similar experimental operations can support rival theories until new concepts and agreed procedures help coordinate chemical classification and quantitative accounting.",
+  "The connection represents the wider field of pneumatic investigation and chemical reform. It does not establish a priority claim or exclusive line of influence between two participants."
+ ],
+ "r14": [
+  "Organisms and records of their origin furnish information about variation and distribution that can be investigated comparatively far from their places of collection.",
+  "Transport and storage require networks of ships, scientific institutions and local intermediaries, whose work determines the condition and variety of the collected material.",
+  "The concentration of specimens in particular institutions expands comparative research while rearranging authority over the interpretation and ownership of the materials.",
+  "The pattern exemplifies an asymmetrical collecting relationship rather than tracing every object or treating originating regions as passive suppliers without knowledge of their own."
+ ],
+ "r15": [
+  "Collected organisms and observations about their distribution supply evidence for considering the geographical relations among species and how those relations developed.",
+  "The observations depend on extended field investigation, relationships with local inhabitants, collection practices and correspondence through which findings can be communicated to other researchers.",
+  "Contrasts among specimens and their environments help articulate arguments about descent and differential reproduction while making the relations among individual locations a biological research problem.",
+  "The graphic simplifies a complex history of travel and collaboration. The social conditions of collecting and the provenance of particular specimens require additional attention."
+ ],
+ "r16": [
+  "Laboratory techniques and accounts of disease agents become resources for clinical and public health practices conducted within different social and environmental circumstances.",
+  "Training, research materials and administrative channels connect medical experts across institutions, with local practitioners selecting and adapting techniques in their own contexts.",
+  "The circulation produces new investigations and practical capacities while also connecting medical categories and interventions to the power of colonial authorities.",
+  "The indicated connection represents an extensive institutional field rather than a specific named transfer. Local medical and political contexts remain indispensable to historical interpretation."
+ ],
+ "r17": [
+  "Diagnostic methods and clinical and epidemiological observations provide resources for distinguishing particular infections and formulating practical interventions.",
+  "Practitioners and officials gather information, undertake investigations and circulate results through local institutions and transregional educational and publication networks.",
+  "Medical knowledge is produced and modified in the course of addressing local problems, within administrative arrangements that assign authority and resources unequally.",
+  "The map represents a context of circulation rather than a documented itinerary for a specific scientific result. Particular networks and contributions must be established through historical evidence."
+ ],
+ "r18": [
+  "Related formal techniques and mathematical problems circulate among researchers developing different representations and understandings of the emerging quantum theory.",
+  "Meetings, advanced training, shared investigations and written exchanges enable specialists to compare computational achievements and formulate disagreements over interpretation.",
+  "The movement of researchers and mathematical arguments allows communities to develop shared predictions while continuing to dispute the physical significance of their calculations.",
+  "These are representative centers, not the only sites in which quantum theory developed. A particular connection between individuals or techniques requires further documentary specification."
+ ],
+ "r19": [
+  "The movement involves trained people and the intellectual and practical capacities they carry, rather than a straightforward transfer of a finished body of knowledge.",
+  "Persecution and forced displacement shape the opportunities of individual researchers, while recruitment and institutional support in new locations determine whether and how their expertise can be exercised.",
+  "New research communities develop through altered relationships among people, resources and opportunities, even as displacement causes disruption and losses to individuals and institutions.",
+  "The broad geographical link should not be read as one person's experience or a comprehensive picture of migration, which involved multiple routes and radically different circumstances."
+ ],
+ "r20": [
+  "Records produced through oceanographic surveys and seismic monitoring become resources for geographically extensive comparisons of geological structures and processes.",
+  "National institutions and international programs coordinate expeditions and procedures for distributing measurements among researchers with different forms of specialist expertise.",
+  "Combining magnetic, bathymetric and seismic information permits a coherent account of the organization of Earth's surface that could not be assessed through one local record.",
+  "The line represents a larger network facilitating comparability and access to findings. It does not establish that one specific bilateral partnership produced the resulting synthesis."
+ ],
+ "r21": [
+  "Protocols for organizing and retrieving linked digital information provide resources for researchers to exchange documents and reference related materials across networked systems.",
+  "Development and refinement involve technical specialists, institutions maintaining distributed network infrastructure and communities agreeing on interoperable standards for communication.",
+  "Shared standards enable information to be linked and transmitted across institutional boundaries, changing the organization and scale of publication and research collaboration.",
+  "The development and circulation of networked resources involve many participants and sites. The displayed nodes orient readers within a distributed system rather than presenting a complete network topology."
+ ],
+ "r22": [
+  "Semiconductor technology and computational systems become available to researchers through networks that connect material production, software expertise and organization of research.",
+  "Commercial relationships, conferences and university and corporate research make equipment and technical know-how available to particular groups, with resources distributed unevenly across institutions.",
+  "Access to hardware and techniques changes which computational problems are feasible and who can develop or evaluate new systems at scale.",
+  "The map is a qualitative representation of relationships among research and production settings, not a statistical account of the volume of trade or of all movements of equipment."
+ ],
+ "r23": [
+  "The comparison identifies mathematical approaches to approximations and infinite series that can be investigated in terms of their procedures, results and purposes.",
+  "Researchers can compare documented arguments from each tradition directly, examining the relationship between the problems posed and the techniques used to address them.",
+  "Intellectual similarities reveal opportunities for comparative history while differences in notation, justification and astronomical or other motivations highlight distinct settings of mathematical development.",
+  "A valid claim of direct borrowing would require evidence of transmission through identifiable texts or intermediaries. The comparison deliberately leaves that historical question open."
+ ],
+ "r24": [
+  "Printing creates different possibilities for reproducing and distributing comparable texts under particular technical arrangements, facilitating historical comparison across regions.",
+  "The comparison investigates printing technologies, economic arrangements and networks of readers and artisans through surviving evidence from the respective settings.",
+  "Different configurations of literacy, institutions and access shape which texts are reproduced and how printing contributes to teaching, criticism or public administration.",
+  "The schematic comparison points to independent historical settings rather than asserting a particular origin or transmission route. Similar consequences of a technology need not indicate a shared causal history."
+ ]
+};
+ const fields=["object","mediation","change","caution"];
+ for(const record of KA_ROUTES){
+  const ex=detail[record.id];
+  if(ex)fields.forEach((field,i)=>record[field]+=' '+ex[i]);
+ }
+}
+
+{
+ const lens={
+ "Barseghyan": "Distinguish historically accepted accounts from theories merely pursued and identify the methods researchers actually use to judge them. This requires studying concrete appraisal decisions and allowing for heterogeneous communities.",
+ "Kuhn": "Reconstruct the shared exemplars and recognized puzzles that organize research before deciding whether developments amount to an anomaly, a crisis or a broader disciplinary transformation.",
+ "Lakatos": "Compare successive theoretical developments and identify protected commitments and adjustable assumptions. Appraise whether revisions generate independent successes or primarily accommodate already observed discrepancies.",
+ "Fleck": "Examine how education, conventions of representation and communication establish the capacity to recognize a fact. Trace the transformations that occur when findings travel among differently situated thought collectives.",
+ "Merton": "Investigate how recognition, institutional resources and expectations of scientific conduct organize research. Consider the relation between professed norms and the actual distribution of opportunities, rewards and credit.",
+ "Bourdieu": "Map the unequal positions and resources of participants competing to define legitimate problems and evaluation standards. Ask how the field's internal criteria relate to institutional and external sources of influence.",
+ "Latour": "Follow concrete transformations through instruments, records and organizational relations as phenomena become reproducibly communicable. Examine the work that permits a claim to travel, stabilize or be challenged.",
+ "Gieryn": "Examine when participants define their work as scientific and distinguish it from rival forms of inquiry or expertise. Investigate the resources, autonomy and credibility affected by those classifications.",
+ "Jasanoff": "Trace how scientific categories and procedures organize governance while institutional and political arrangements help define objects of inquiry. Study these two processes together in their specific historical setting.",
+ "Raj": "Follow the practical work of translation, adaptation and negotiation linking specialists across locations. Avoid assuming that knowledge was fully formed at one origin and passively received elsewhere.",
+ "Harding": "Identify how social location affects the questions asked, information gathered and assumptions left unexamined. Consider whether broader participation and explicit examination of standpoint can improve the reliability of inquiry."
+};
+ for(const item of KA_LENS){const extra=lens[item[0]];if(extra){const before=item[3];item[3]+=' '+extra;const person=KA_PEOPLE.find(p=>p.name===item[1]);if(person&&person.bio===before)person.bio=item[3];}}
+}

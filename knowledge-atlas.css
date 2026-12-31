@@ -253,3 +253,17 @@ body.ka-world main,body.tr-world main,body.wm-world main{scroll-margin-top:104px
 .cd-actors .cd-note{display:block;margin-top:5px}
 .cd-back{display:none}
 @media(max-width:900px){.cd-comparison-layout{grid-template-columns:1fr}.cd-back{display:inline-block;color:#315f4c;font-weight:600;font-size:.86rem}.cd-profile{scroll-margin-top:115px}}
+
+/* Cross-cultural astronomy comparison: keep the table readable on narrow screens. */
+.cd-modelmatrix{margin:18px 0 12px}.cd-modelmatrix>p{max-width:none;line-height:1.65}
+.cd-modelscroll{overflow-x:auto;max-width:100%;border:1px solid #cbd9ce;border-radius:8px;margin-top:12px}
+.cd-modelscroll table{width:100%;min-width:940px;border-collapse:collapse;font-size:.86rem;line-height:1.48}
+.cd-modelscroll th,.cd-modelscroll td{text-align:left;vertical-align:top;border-bottom:1px solid #dbe4da;padding:11px 13px}
+.cd-modelscroll thead th{background:#e8f0e6;color:#315c4a;font-weight:750}
+.cd-modelscroll tbody tr:nth-child(even){background:#f5f8f2}
+.cd-modelscroll tbody th{min-width:180px;width:22%;font-weight:600}
+.cd-modelscroll tbody th small{display:block;font-weight:400;color:#577364;margin-top:4px}
+.cd-modeljump{appearance:none;background:transparent;border:0;color:#285e49;font:inherit;font-weight:750;cursor:pointer;text-align:left;padding:0;text-decoration:underline;text-decoration-color:#a6c0ae;text-underline-offset:3px}
+.cd-modeljump:hover,.cd-modeljump:focus-visible{color:#153e2d;text-decoration-color:currentColor}
+.cd-modelscroll:focus-visible{outline:2px solid #487c64}
+.cd-evidence-card p,.cd-context-grid p,.cd-selected-claim,.cd-position-claim,.cd-position-assessment{overflow-wrap:anywhere}
